@@ -5,4 +5,4 @@ HousingAntiCheat is a Minecraft bot created to monitor parkour times and automat
 This project is in early development. The current version may be working, but is not recommended to be used in production due to the unstable nature of early development projects.
 
 ## Pages
-TBD
+* [Configuration](https://github.com/novemberlc/HousingAntiCheat/wiki/Configuration)
