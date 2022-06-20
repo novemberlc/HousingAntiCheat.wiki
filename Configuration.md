@@ -31,9 +31,7 @@ Depending on if your account is a Microsoft or Mojang account, you will need to 
 
 The `"ownername"` is the name of the Minecraft account hosting the Housing. This is how the bot knows who's Housing to join.
 
-`"housingnumber"` is based on the position of the Housing in the `/visit` menu. This field accepts values between 1 and 3, and if it is wrong the bot will not connect to the correct Housing.
-
-![](https://cdn.unchld.me/img/s69h2.png)
+`"housingname"` is the name of your housing as it appears in the `/visit` menu. The name must use the exact "font" that the title uses (formatting like bold and colors can be ignored).
 
 ## Discord
 
