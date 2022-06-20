@@ -1,0 +1,1 @@
+This project is made by [novemberlc](https://github.com/novemberlc) and [unchilled](https://github.com/unchilled), and based on [Housecord](https://github.com/unchilled/Housecord), also developed by unchilled.
