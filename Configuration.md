@@ -50,3 +50,5 @@ In order to use this feature, you'll need to create a bot at https://discord.com
 This system is able to recognize when somebody gets a time, and ban them if the time is too short to be humanly possible. By default, this is set to 3 minutes. 
 
 You can change how many minutes will set off the anticheat by changing the number under `"autobantime"`. This time is in minutes, and will not work with decimals, only whole numbers. If the player completes the parkour without passing this amount of minutes, they will be banned. Setting this option to `"0"` disables the anticheat.
+
+A good way to set a time for a hallway style parkour is to measure the time it takes to complete the first hallway, then multiply it by the number of hallways in the parkour. It isn't very precise but it's basically guaranteed to be shorter than the fastest possible time, preventing false bans.
