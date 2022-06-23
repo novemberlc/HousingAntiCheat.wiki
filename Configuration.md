@@ -53,7 +53,7 @@ You can change how many minutes will set off the anticheat by changing the numbe
 
 A good way to set a time for a hallway style parkour is to measure the time it takes to complete the first hallway, then multiply it by the number of hallways in the parkour. It isn't very precise but it's basically guaranteed to be shorter than the fastest possible time, preventing false bans.
 
-
+## Sample
 Here's what a properly formatted config might look like:
 ```
 {
