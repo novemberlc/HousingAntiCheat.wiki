@@ -33,6 +33,8 @@ The `"ownername"` is the name of the Minecraft account hosting the Housing. This
 
 `"housingname"` is the name of your housing as it appears in the `/visit` menu. The name must use the exact "font" that the title uses (formatting like bold and colors can be ignored).
 
+IMPORTANT: If you're using Microsoft authentication, put your email in the `"email"` field and leave the `"pass"` blank. A code will be generated on the first run that will allow you to connect to your Microsoft account.
+
 ## Discord
 
 Discord log integration allows you to view the automatic bans from a channel in Discord. To enable this functionality, change `"enabled"` to `true`
