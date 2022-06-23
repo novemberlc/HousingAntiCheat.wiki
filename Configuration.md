@@ -61,7 +61,7 @@ Here's what a properly formatted config might look like:
 {
     "minecraft": {
         "email": "example@example.com",
-        "pass": "examplepassword",
+        "pass": "",
         "auth": "microsoft",
         "ownername": "novemberlc",
         "housingname": "[EASY] Rainbow Parkour"
