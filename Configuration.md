@@ -8,7 +8,7 @@ Download the template configuration file [here](https://github.com/novemberlc/Ho
         "pass": "",
         "auth": "microsoft or mojang",
         "ownername": "",
-        "housingnumber": ""
+        "housingname": ""
     },
     "discord": {
         "enable": false,
@@ -52,3 +52,25 @@ This system is able to recognize when somebody gets a time, and ban them if the 
 You can change how many minutes will set off the anticheat by changing the number under `"autobantime"`. This time is in minutes, and will not work with decimals, only whole numbers. If the player completes the parkour without passing this amount of minutes, they will be banned. Setting this option to `"0"` disables the anticheat.
 
 A good way to set a time for a hallway style parkour is to measure the time it takes to complete the first hallway, then multiply it by the number of hallways in the parkour. It isn't very precise but it's basically guaranteed to be shorter than the fastest possible time, preventing false bans.
+
+
+Here's what a properly formatted config might look like:
+```
+{
+    "minecraft": {
+        "email": "example@example.com",
+        "pass": "examplepassword",
+        "auth": "microsoft",
+        "ownername": "novemberlc",
+        "housingname": "[EASY] Rainbow Parkour"
+    },
+    "discord": {
+        "enable": true,
+        "token": "lpDpQphgUpQXjuViLysJuRzI.PgJwv.kGwJduyGdyGHDgHDERvfthJHdhrs",
+        "logchannelid": "730766144241743322"
+    },
+    "anticheat": {
+        "autobantime": "3"
+    }
+}
+```
